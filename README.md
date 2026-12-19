@@ -17,8 +17,8 @@ Digite o número da opção que deseja e siga as orientações que estão no pr�
 
 ## 💙 Support
 
-- https://livepix.gg/bluice/assinatura
-- https://apoia.se/canalbluice
+- https://pixie.gg/profmugomes
+- https://github.com/sponsors/profmugomes
 
 ## Requisitos
 
@@ -40,11 +40,11 @@ Digite o número da opção que deseja e siga as orientações que estão no pr�
 
 ## 👤 Desenvolvedor
 
-**Murilo Gomes Julio**
+**Murilo Gomes**
 
-🔗 [https://www.bluice.com.br](https://www.bluice.com.br)
+🔗 [https://www.profmugomes.com.br](https://www.profmugomes.com.br)
 
-📺 [https://youtube.com/@bluiceoficial](https://youtube.com/@bluiceoficial)
+📺 [https://youtube.com/@profmugomes](https://youtube.com/@profmugomes)
 
 ## License
 
