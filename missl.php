@@ -1,8 +1,8 @@
 <?php
-# Copyright (C) 2025-2026 Murilo Gomes Julio
+# Copyright (C) 2025-2026 Murilo Gomes <profmugomes.com.br>
 # SPDX-License-Identifier: GPL-2.0-only
 
-# Site: https://www.bluice.com.br
+# Site: https://www.profmugomes.com.br
 
 function input(string $msg): string {
     echo $msg;
@@ -11,10 +11,10 @@ function input(string $msg): string {
 
 while (true) {
     echo 'Script desenvolvido por Murilo Gomes' . PHP_EOL;
-    echo 'Site: https://www.bluice.com.br' . PHP_EOL . PHP_EOL;
-    echo 'Apoie: https://github.com/sponsors/bluiceoficial' . PHP_EOL . PHP_EOL;
+    echo 'Site: https://www.profmugomes.com.br' . PHP_EOL . PHP_EOL;
+    echo 'Apoie: https://github.com/sponsors/profmugomes' . PHP_EOL . PHP_EOL;
 
-    echo '-------------------------------- MiSSL v3.0.2 --------------------------------' . PHP_EOL;
+    echo '-------------------------------- MiSSL v3.0.3 --------------------------------' . PHP_EOL;
     echo 'Selecione uma opção:' . PHP_EOL;
     echo '1. Iniciar o servidor Apache2' . PHP_EOL;
     echo '2. Iniciar o servidor MariaDB' . PHP_EOL . PHP_EOL;
@@ -109,8 +109,8 @@ DNS.2 = www.{$nomesub}.localhost");
     ServerAdmin webmaster@localhost
     ServerName {$nomesub}.localhost
     ServerAlias www.{$nomesub}.localhost
-    DocumentRoot {$home}/{$pastaprojetos}/{$nomesub}
-    <Directory {$home}/{$pastaprojetos}/{$nomesub}>
+    DocumentRoot {$home}/{$pastaprojetos}/{$nomesub}/public
+    <Directory {$home}/{$pastaprojetos}/{$nomesub}/public>
         Options Indexes FollowSymLinks
         AllowOverride All
         Require all granted
@@ -124,8 +124,8 @@ DNS.2 = www.{$nomesub}.localhost");
     ServerAdmin webmaster@localhost
     ServerName {$nomesub}.localhost
     ServerAlias www.{$nomesub}.localhost
-    DocumentRoot {$home}/{$pastaprojetos}/{$nomesub}
-    <Directory {$home}/{$pastaprojetos}/{$nomesub}>
+    DocumentRoot {$home}/{$pastaprojetos}/{$nomesub}/public
+    <Directory {$home}/{$pastaprojetos}/{$nomesub}/public>
         Options Indexes FollowSymLinks
         AllowOverride All
         Require all granted
